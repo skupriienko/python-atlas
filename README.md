@@ -68,6 +68,9 @@ Python Learning Library
 
 - [[Работа]](https://rabota.ua/)
 
+- [[Software Engineer Job Description Template - Scaler Blogs]](https://www.scaler.com/blog/software-engineer-job-description/)
+
+
 ## **Programming (learning)**
 
 ### **Roadmaps**
@@ -127,6 +130,8 @@ Python Learning Library
 - [[Советы сеньоров: как прокачать знания junior Front-end/JavaScript \| DOU]](https://dou.ua/lenta/articles/senior-frontend-tips/)
 
 - [[Хочу стать веб-разработчиком: подробный план по изучению JavaScript]](https://tproger.ru/curriculum/javascript-curriculum/)
+
+- [[Data Science Roadmap : Step-by-Step Guide - Scaler Blogs]](https://www.scaler.com/blog/data-science-roadmap/)
 
 ### **MOOC and courses**
 
