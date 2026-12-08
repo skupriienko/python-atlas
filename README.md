@@ -1,10 +1,27 @@
-# Awesome-Python-Learning v.1.2.0
+# python-atlas
 ![Awesome Python Learning](Awesome_Python_Learning.png)
+
+Bookmarking hundreds of Python tutorials, interview guides, and engineering roadmaps across browser tabs makes structured learning nearly impossible. `python-atlas` organizes 1,520 curated Python resources into categorized Markdown sections and a queryable UTF-8 CSV (`Awesome_Python_Learning.csv`).
+
+## Quickstart
+
+Run the offline catalog summary:
+
+```bash
+python examples/quickstart.py
+```
+
+Or filter by category in Python:
+
+```python
+import pandas as pd
+
+df = pd.read_csv("Awesome_Python_Learning.csv", sep=";")
+print(df[df["Category"] == "Roadmaps"][["Title", "URL"]].head())
+```
 
 ## Full list of links
 See full list with categories in [Awesome_Python_Learning.csv](Awesome_Python_Learning.csv) - 1520 links!
-
-Python Learning Library
 
 ## **Contents**
 
@@ -1944,3 +1961,22 @@ Python Learning Library
 - [[Что лучше изучить: JavaScript стандарта ES5, стандарта ES6 или TypeScript?]](https://tproger.ru/translations/es5-es6-or-typescript/)
 
 - [[Что такое Kotlin и с чем его едят: обучающее руководство и сравнение нового языка Android-разработки с Java]](https://tproger.ru/translations/kotlin-vs-java-android/)
+
+## Technical Architecture & Specialist Reference
+
+- **Catalog Table (`Awesome_Python_Learning.csv`)**: Semicolon-delimited (`;`) UTF-8 dataset with columns `Title`, `URL`, and `Category`.
+- **Supplementary Workbook (`Django.xlsx`)**: Topic-specific spreadsheet index.
+- **Validation (`tests/test_catalog.py`)**: Verifies schema, row count (>= 1,500), and URL formatting offline.
+
+## When NOT to Use
+
+- Do not treat historical 2020-era external URLs as guaranteed live without running a link checker.
+- Do not parse `Awesome_Python_Learning.csv` with comma `,` as the delimiter; pass `sep=";"`.
+
+## Maintainer
+
+Serhii Kupriienko (@skupriienko) — https://github.com/skupriienko · https://skupriienko.github.io/
+
+## License
+
+See [LICENSE](LICENSE).
