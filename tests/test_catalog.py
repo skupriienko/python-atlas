@@ -1,6 +1,7 @@
 """Offline unit tests for python-atlas catalog."""
 
 from pathlib import Path
+
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
