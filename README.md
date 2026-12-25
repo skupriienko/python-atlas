@@ -85,6 +85,9 @@ See full list with categories in [Awesome_Python_Learning.csv](Awesome_Python_Le
 
 - [[Работа]](https://rabota.ua/)
 
+- [[Software Engineer Job Description Template - Scaler Blogs]](https://www.scaler.com/blog/software-engineer-job-description/)
+
+
 ## **Programming (learning)**
 
 ### **Roadmaps**
@@ -144,6 +147,8 @@ See full list with categories in [Awesome_Python_Learning.csv](Awesome_Python_Le
 - [[Советы сеньоров: как прокачать знания junior Front-end/JavaScript \| DOU]](https://dou.ua/lenta/articles/senior-frontend-tips/)
 
 - [[Хочу стать веб-разработчиком: подробный план по изучению JavaScript]](https://tproger.ru/curriculum/javascript-curriculum/)
+
+- [[Data Science Roadmap : Step-by-Step Guide - Scaler Blogs]](https://www.scaler.com/blog/data-science-roadmap/)
 
 ### **MOOC and courses**
 
